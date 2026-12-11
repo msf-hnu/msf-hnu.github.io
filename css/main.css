@@ -2549,4 +2549,35 @@ ul.breadcrumb li + li:last-child {
   .post-title {
     font-size: 18px;
   }
+  
+/* Curriculum Vitae link */
+.site-cv {
+    margin: 8px 0 4px;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.site-cv a {
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 500;
+    color: #555;
+    background: none;
+    border: none;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.site-cv a i {
+    margin-right: 3px;
+    font-size: 13px;
+}
+
+.site-cv a:hover,
+.site-cv a:focus-visible {
+    color: #222;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
 }
