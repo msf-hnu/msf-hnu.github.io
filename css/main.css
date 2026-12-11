@@ -2550,6 +2550,9 @@ ul.breadcrumb li + li:last-child {
     font-size: 18px;
   }
   
+
+
+}
 /* Curriculum Vitae link */
 .site-cv {
     margin: 8px 0 4px;
@@ -2578,6 +2581,4 @@ ul.breadcrumb li + li:last-child {
     color: #222;
     text-decoration: underline;
     text-underline-offset: 3px;
-}
-
 }
